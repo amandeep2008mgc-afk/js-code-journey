@@ -16,3 +16,39 @@ let isLoggedIn = 1
 let aman = Boolean(isLoggedIn)
 console.log(aman);
 
+//*****************operations ************* *//
+
+
+let value =3
+let negValue =-value
+console.log(negValue);
+
+/*
+console.log(2+2);
+console.log(2-2);
+console.log(2*2);
+console.log(2/2);
+console.log(2%2); //remainder or modulus ke liye
+console.log(2**3);//exponential operator or power jaise 2 ki power 3 hai
+*/
+
+/*let str1 ="hello"
+let str2 = "  aman"
+let str3 =str1 + str2//it is called concatenation of strings
+console.log(str3);*/
+
+console.log(1 + "2");
+console.log("1"+2);
+console.log("1" + "2");
+console.log(1 + 2 + "3");//first 1+2=3 then 3+"3"=33
+   
+
+
+let num1,num2,num3
+
+let marks = 100
+marks++;//it inc the no. by one
+console.log(marks++);
+++marks;
+console.log(++marks);
+
