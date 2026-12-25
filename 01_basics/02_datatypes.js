@@ -1,5 +1,4 @@
 "use strict";//treat all js code as newer version of js
-
 // alert("hello world")//this will show a pop up message on the screen with hello world message.bcz we are using node js not browser.
 
 console.log(3+3);console.log("hello world");//use seperate bcz readiably matters a 
@@ -12,7 +11,7 @@ numbers or int
 strings
 boolean
 undefined==>sirf variable declare kiya hai value nhi di
-null==>standalone value,empty hai udefined nhi hai
+null==>standalone value,empty hai undefined nhi hai
 bigint==>jyadar bade number ko represent karne ke liye use hota hai
 symbol ==>uniqueness define karne ke liye use hota hai
 
@@ -23,5 +22,18 @@ object
 
 
 */
-let age = null//null ka type object hai
+let age = null//null ka typeof object hai
 console.log(typeof age);
+
+let aayu = 20;//iska typeof number hai
+console.log(typeof aayu);
+
+aayu = "twenty";//iska typeof string hai
+console.log(typeof aayu);   
+ 
+aayu=null;//iska typeof object hai
+console.log(typeof aayu);
+
+
+aayu=undefined;//iska typeof undefined hai
+console.log(typeof aayu);

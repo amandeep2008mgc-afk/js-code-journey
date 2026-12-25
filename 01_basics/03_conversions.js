@@ -52,3 +52,16 @@ console.log(marks++);
 ++marks;
 console.log(++marks);
 
+
+
+let mark=20;
+console.log(typeof mark);
+
+let booleanmark = Boolean(mark);
+console.log(typeof booleanmark);
+
+let studentA=1;
+let studentB=2;
+let studentC="3";
+
+console.log(1+"2"+"3");

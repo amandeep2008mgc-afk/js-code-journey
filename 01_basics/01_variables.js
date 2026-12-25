@@ -12,3 +12,14 @@ console.table([accountId,accountEmail,accountPassword,accountCity,accountState])
 /* 
 prefer not to use var to declare variables because it is function scoped and can lead to unexpected behavior in certain situations. Instead, use let and const for better control over variable scope and to avoid potential issues with variable hoisting.
 */
+//const cant be redeclared and cant be redefined.
+//let can be redefined but cant be redeclared in the same scope.
+//var can be redeclared and redefined in the same scope.
+const  name = 34;
+const nam =34;
+console.log(name);
+console.log(nam);
+let aman=20;
+let ama=20;
+console.log(aman);
+console.log(ama);
